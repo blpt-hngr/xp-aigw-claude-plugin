@@ -1,0 +1,19 @@
+{
+  "name": "xp-aigw",
+  "version": "0.1.0",
+  "description": "XP's ticket marketplace on Claude, with sign-in through LoginID AIGW",
+  "author": {
+    "name": "XP",
+    "url": "https://xp.tickets"
+  },
+  "homepage": "https://mcp.xp.tickets/aigw",
+  "repository": "https://github.com/blpt-hngr/xp-aigw-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "xp",
+    "tickets",
+    "events",
+    "loginid",
+    "aigw"
+  ]
+}

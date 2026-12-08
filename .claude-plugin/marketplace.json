@@ -1,0 +1,17 @@
+{
+  "name": "xp-aigw",
+  "owner": {
+    "name": "XP",
+    "url": "https://xp.tickets"
+  },
+  "description": "XP's ticket marketplace on Claude, with sign-in through LoginID AIGW",
+  "plugins": [
+    {
+      "name": "xp-aigw",
+      "source": "./plugins/xp-aigw",
+      "description": "XP marketplace MCP with sign-in through LoginID AIGW (https://mcp.xp.tickets/aigw/mcp)",
+      "category": "ticketing",
+      "keywords": ["xp", "tickets", "events", "loginid", "aigw", "mcp"]
+    }
+  ]
+}
