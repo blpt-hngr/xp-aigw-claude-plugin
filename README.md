@@ -4,12 +4,21 @@ A Claude plugin for XP's ticket marketplace, with sign-in through LoginID AIGW. 
 
 ## Install
 
+Claude Code, in a terminal:
+
 ```
-/plugin marketplace add blpt-hngr/xp-aigw-claude-plugin
-/plugin install xp-aigw@xp-aigw
+claude plugin install xp-aigw --marketplace https://github.com/blpt-hngr/xp-aigw-claude-plugin
 ```
 
-Then run `/mcp`, pick `plugin:xp-aigw:xp` and choose Authenticate when an account tool asks you to sign in.
+Or inside a Claude Code session:
+
+```
+/plugin install xp-aigw --marketplace https://github.com/blpt-hngr/xp-aigw-claude-plugin
+```
+
+Claude on the web or desktop: Customize > Plugins > Add > Add marketplace, paste `https://github.com/blpt-hngr/xp-aigw-claude-plugin`, then add the xp-aigw plugin and connect it under Connectors.
+
+To sign in from Claude Code, run `/mcp`, pick `plugin:xp-aigw:xp` and choose Authenticate.
 
 To try it without installing: `claude --plugin-dir ./plugins/xp-aigw`.
 
